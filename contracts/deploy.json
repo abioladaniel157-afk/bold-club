@@ -1,0 +1,10 @@
+{
+  "contracts": [
+    {
+      "name": "BoldClub633e",
+      "args": {
+        "owner_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
